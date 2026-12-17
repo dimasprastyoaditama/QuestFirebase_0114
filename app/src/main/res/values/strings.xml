@@ -9,5 +9,5 @@
     <string name="telpon">Telpon Siswa</string>
     <string name="required_field">* harus diisi</string>
     <string name="btn_submit">Submit</string>
-
+    <string name="back">Kembali</string>
 </resources>
