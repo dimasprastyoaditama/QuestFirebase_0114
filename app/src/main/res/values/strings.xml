@@ -2,4 +2,6 @@
 <resources>
     <string name="app_name">MyFirebase</string>
     <string name="entry_siswa">Tambah Siswa</string>
+    <string name="edit_siswa">Edit Siswa</string>
+
 </resources>
