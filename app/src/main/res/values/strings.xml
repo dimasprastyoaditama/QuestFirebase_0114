@@ -11,4 +11,6 @@
     <string name="btn_submit">Submit</string>
     <string name="back">Kembali</string>
     <string name="loading">Loading</string>
+    <string name="gagal">Gagal memuat data</string>
+
 </resources>
