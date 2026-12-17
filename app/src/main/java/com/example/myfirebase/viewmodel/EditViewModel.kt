@@ -33,5 +33,20 @@ class EditViewModel(
         }
     }
 
+    fun updateUiState(detailSiswa: DetailSiswa) {
+        uiStateSiswa =
+            UIStateSiswa(detailSiswa = detailSiswa, isEntryValid = validasiInput(detailSiswa))
+    }
+
+    private fun validasiInput(uiState: DetailSiswa = uiStateSiswa.detailSiswa): Boolean {
+        return with(uiState) {
+            nama.isNotBlank() &&
+                    nama.all { it.isLetter() || it.isWhitespace() } &&
+                    alamat.isNotBlank() &&
+                    telpon.isNotBlank() &&
+                    telpon.all { it.isDigit() }
+        }
+    }
+
     
 }
