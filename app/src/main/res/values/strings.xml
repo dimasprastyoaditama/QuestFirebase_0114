@@ -6,4 +6,6 @@
     <string name="detail_siswa">Detail Siswa</string>
     <string name="nama">Nama Siswa</string>
     <string name="alamat">Alamat Siswa</string>
+    <string name="telpon">Telpon Siswa</string>
+
 </resources>
