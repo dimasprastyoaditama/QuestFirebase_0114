@@ -13,4 +13,14 @@
     <string name="loading">Loading</string>
     <string name="gagal">Gagal memuat data</string>
     <string name="retry">Coba Lagi</string>
+
+    <string name="update">Edit</string>
+    <string name="delete">Hapus</string>
+    <string name="nama1">Nama Siswa:</string>
+    <string name="alamat1">Alamat Siswa:</string>
+    <string name="telpon1">Telpon Siswa:</string>
+    <string name="attention">Perhatian</string>
+    <string name="tanya">Apakah Anda yakin ingin menghapus data siswa ini?</string>
+    <string name="no">Tidak</string>
+    <string name="yes">Ya</string>
 </resources>
